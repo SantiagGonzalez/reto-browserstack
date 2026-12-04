@@ -1,0 +1,14 @@
+projectName: Reto Tecnico BrowserStack SQA
+buildName: Build 1 - Ejecucion Navegador Unico
+buildIdentifier: ${DATE_TIME}
+framework: cucumber-junit4
+platforms:
+  - os: Windows
+    osVersion: 11
+    browserName: Chrome
+    browserVersion: latest
+parallelsPerPlatform: 1
+browserstackLocal: false
+debug: true
+networkLogs: true
+consoleLogs: info
